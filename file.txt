@@ -62,3 +62,4 @@ footer link href from "#" to "/privacy".
 git commit -m "landing: add privacy policy page and route”
 
 
+
